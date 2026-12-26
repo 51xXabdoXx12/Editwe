@@ -8,6 +8,9 @@ Version: 2.4.1
 Text Domain: alhakim
 */
 
+/* Readex Pro, the brand face (--hk-font). Loaded here so the theme does not depend on the visitor's system fonts. */
+@import url('https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300..700&display=swap');
+
 /* ===================================================================
    1. Tokens. The client identity (brand/src): five colours, Readex Pro.
    Contrast, WCAG 2.x, measured (SPEC.md):

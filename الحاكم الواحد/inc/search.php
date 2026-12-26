@@ -5,4 +5,4 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-require __DIR__ . '/archive.php';
+require HK_DIR . '/assets/Archieve.php';
